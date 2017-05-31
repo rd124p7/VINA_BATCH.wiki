@@ -41,7 +41,7 @@ In order to use VINA_BATCH properly the application will need to be run first, t
   The CPU text box allows you to change the number of CPU cores that Vina will use. If the text is red, that means you are attempting to use more cores that the CPU has. **DEFAULT: 6 cores**
 
 
-## Somethings to keep in mind
+## Things to keep in mind
 
   ### The Refresh Button
   If by chance you forgot to copy a structure before running it, this will update the structure queue to include that structure.
